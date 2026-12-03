@@ -67,10 +67,9 @@ select {
 }
 
 #layer-snodi {
-  /*display: none; */
+  display: none;
 }
 
-/* Stile per la linea del percorso dinamico (Serpentina in movimento) */
 .percorso-animato {
   fill: none;
   stroke: #0284c7;
