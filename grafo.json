@@ -23,24 +23,26 @@
   },
   "snodo-aule": {
     "edificio-aule": 30,
-    "snodo-incrocio-ovest": 100
+    "snodo-incrocio-ovest": 120
   },
   "snodo-mensa": {
     "edificio-mensa": 30,
-    "snodo-incrocio-ovest": 100
+    "snodo-incrocio-ovest": 100,
+    "snodo-biblioteca": 100
   },
   "snodo-biblioteca": {
     "edificio-biblioteca": 30,
     "snodo-incrocio-ovest": 200,
-    "snodo-incrocio-est": 200
+    "snodo-incrocio-est": 200,
+    "snodo-mensa": 100
   },
   "snodo-laboratori": {
     "edificio-laboratori": 30,
-    "snodo-incrocio-ovest": 100
+    "snodo-incrocio-est": 120
   },
   "snodo-palestra": {
     "edificio-palestra": 30,
-    "snodo-incrocio-ovest": 100
+    "snodo-incrocio-est": 120
   },
 
   "snodo-incrocio-ovest": {
