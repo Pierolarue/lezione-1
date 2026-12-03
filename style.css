@@ -65,3 +65,7 @@ select {
   stroke: #450a0a;
   stroke-width: 4px;
 }
+
+#layer-snodi {
+  /*display: none; */
+}

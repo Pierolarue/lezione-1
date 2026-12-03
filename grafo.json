@@ -1,0 +1,58 @@
+{
+  "edificio-uffici": {
+    "snodo-uffici": 30
+  },
+  "edificio-aule": {
+    "snodo-aule": 30
+  },
+  "edificio-mensa": {
+    "snodo-mensa": 30
+  },
+  "edificio-biblioteca": {
+    "snodo-biblioteca": 30
+  },
+  "edificio-laboratori": {
+    "snodo-laboratori": 30
+  },
+  "edificio-palestra": {
+    "snodo-palestra": 30
+  },
+  "snodo-uffici": {
+    "edificio-uffici": 30,
+    "snodo-incrocio-ovest": 100
+  },
+  "snodo-aule": {
+    "edificio-aule": 30,
+    "snodo-incrocio-ovest": 100
+  },
+  "snodo-mensa": {
+    "edificio-mensa": 30,
+    "snodo-incrocio-ovest": 100
+  },
+  "snodo-biblioteca": {
+    "edificio-biblioteca": 30,
+    "snodo-incrocio-ovest": 200,
+    "snodo-incrocio-est": 200
+  },
+  "snodo-laboratori": {
+    "edificio-laboratori": 30,
+    "snodo-incrocio-ovest": 100
+  },
+  "snodo-palestra": {
+    "edificio-palestra": 30,
+    "snodo-incrocio-ovest": 100
+  },
+
+  "snodo-incrocio-ovest": {
+    "snodo-uffici": 100,
+    "snodo-aule": 100,
+    "snodo-mensa": 100,
+    "snodo-biblioteca": 200
+  },
+
+  "snodo-incrocio-est": {
+    "snodo-laboratori": 100,
+    "snodo-palestra": 100,
+    "snodo-biblioteca" :200
+  }
+}
