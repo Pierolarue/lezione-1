@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
   caricaLocaliJSON();
 });
 
-async function caricaMappaSVG() {
+async function caricaMappaSVG(){
   const risposta = await fetch("mappa.svg");
   document.getElementById("mappa-container").innerHTML = await risposta.text();
 }

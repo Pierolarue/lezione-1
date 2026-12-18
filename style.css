@@ -55,7 +55,7 @@ select {
 
 /* Evidenziazione simmetrica */
 .selezionato-da rect {
-  fill: #16a34a !important; /* Verde per Partenza */
+  fill: #16a34a !important;
   stroke: #052e16;
   stroke-width: 4px;
 }

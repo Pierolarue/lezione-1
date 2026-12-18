@@ -1,4 +1,4 @@
-function calcolaDijkstra(grafo, inizio, fine) {
+function calcolaDijkstra(grafo, inizio, fine){
   if (!grafo || !Object.hasOwn(grafo, inizio) || !Object.hasOwn(grafo, fine)) {
     return [];
   }

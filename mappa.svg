@@ -9,7 +9,6 @@
       <rect id="percorso-ovest" x="180" y="80" width="50" height="440" fill="#d1d5db" rx="4" />
   </g>
 
-    <!-- Aggiunta degli eventi onclick collegati a JavaScript -->
   <g id="layer-edifici">
     <g id="edificio-uffici" onclick="selezionaDaMappa('edificio-uffici')">
       <rect x="70" y="80" width="100" height="140" fill="#1e3a8a" rx="6" />
